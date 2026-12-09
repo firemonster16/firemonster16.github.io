@@ -32,14 +32,15 @@ TEAMS = {
     'PSA NAPOLI EST': {
         'url': 'https://www.legapallacanestro.com/serie-b/psa-napoli-est',
         'source': 'lnp', 'location': 'PALADENNERLEIN, NAPOLI, ITALIA',
-        'aliases': ['PSA Napoli Est', 'PSA Basket Napoli', 'PSA Napoli']},
+        'aliases': ['PSA Napoli Est', 'PSA Basket Napoli', 'PSA Napoli', 'Skills4u Napoli Est'
+],
 }
 ALIASES = {
     'internazionale ii': ['inter u23', 'inter ii', 'internazionale u23'],
     'cerignola': ['audace cerignola', 'audace cerig'],
     'fc sudtirol': ['sudtirol', 'südtirol'],
     'verona': ['hellas verona'],
-    'psa napoli est': ['psa basket napoli', 'psa napoli'],
+    'psa napoli est': ['psa basket napoli', 'psa napoli', 'skills4u napoli est'],
 }
 
 
